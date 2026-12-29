@@ -1,0 +1,13 @@
+{
+  "name": "tgc-music-video",
+  "description": "Skills that take a song idea to a finished AI music video.",
+  "owner": { "name": "Andrey Gruniov", "url": "https://github.com/EternallLight" },
+  "plugins": [
+    {
+      "name": "tgc-music-video",
+      "source": "./",
+      "description": "Make a full AI music video in chat, from the song to the YouTube upload.",
+      "category": "productivity"
+    }
+  ]
+}

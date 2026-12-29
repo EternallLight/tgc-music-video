@@ -1,0 +1,10 @@
+#!/bin/sh
+cd "$(dirname "$0")/.." || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+logs=$(mktemp -d)
+for group in ${*:-Loader Assemble Timing Paid Sync Frames}; do
+  uv run -q --no-project --python 3.11 --with "numpy<2" --with pillow --with fonttools python tests/test_scripts.py "$group" > "$logs/$group" 2>&1 || touch "$logs/failed" &
+done
+wait
+cat "$logs"/[A-Z]*
+[ ! -e "$logs/failed" ]

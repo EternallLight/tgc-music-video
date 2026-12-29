@@ -1,0 +1,29 @@
+{
+  "song": "song.mp3",
+  "language": "en",
+  "fps": 24,
+  "budget": 200,
+  "look": "Photorealistic live-action film still, stormy blue night, warm lamp light, real skin and wet cloth, fine film grain.",
+  "fade_in": 1.0,
+  "fade_out": 2.0,
+  "cast": {
+    "A": {
+      "name": "the lamp keeper",
+      "sheet": "characters/A.png",
+      "look": "woman of about 40, short dark curly hair, thick grey wool sweater, brass key on a cord",
+      "voice": "sings",
+      "color": "#F4F0E8"
+    },
+    "B": {
+      "name": "the rower",
+      "sheet": "characters/B.png",
+      "look": "man of about 45, red beard, yellow oilskin coat, worn leather gloves",
+      "voice": "sings",
+      "color": "#FFC46E"
+    }
+  },
+  "clips": {
+    "s09": { "from": "s01", "at": 7 },
+    "s11": { "end_frame": "frames/s11-end.png" }
+  }
+}

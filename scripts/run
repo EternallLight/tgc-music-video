@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+here=$(cd "$(dirname "$0")" && pwd)
+name=$1
+[ -n "$name" ] && [ -f "$here/$name.py" ] || {
+  echo "usage: run mv|voice|align|frames|paid|check_sync|assemble|titles [options]" >&2
+  exit 2
+}
+shift
+base="--with numpy<2 --with pillow --with fonttools"
+torch="--with torch==2.6.0 --with torchaudio==2.6.0"
+case $name in
+  align) deps="$base $torch --with transformers<5 --with stable-ts --with soundfile" ;;
+  mv|frames|paid) deps="" ;;
+  *) deps=$base ;;
+esac
+export PYTHONDONTWRITEBYTECODE=1
+exec uv run -q --no-project --python 3.11 $deps python "$here/$name.py" "$@"

@@ -1,0 +1,12 @@
+# id|start|end|who|sings|picture|motion
+s01|0|7|-|-|Wide shot of a white lighthouse on a black rock, rain, high waves, one warm beam of light over the sea|the beam sweeps slowly from left to right, waves break on the rock, slow push toward the lighthouse
+s02|7|12.5|A|-|The lamp keeper seen from behind, climbing a narrow iron spiral staircase with a lantern in her hand|she climbs steadily, her shadow turns on the wall, the camera follows from below
+s03|12.5|18.5|A|A|Medium close-up of the lamp keeper beside the great glass lens, warm light on her face, rain on the window behind her|the lens turns slowly, light moves over her face, she sings gently
+s04|18.5|24|A|A|The lamp keeper at the wet window, one hand on the glass, dark sea outside|slow push-in, drops run down the glass, she sings and searches the sea with her eyes
+s05|24|26.3|B|-|The rower in a small wooden boat between high waves, both hands on the oars, the lighthouse far behind him|the boat climbs a wave, he pulls hard on the oars
+s06|26.3|31.8|A|A|Close-up of the lamp keeper, eyes wide with hope, the warm beam passing behind her|she sings with rising strength, the light flares behind her, very slow orbit
+s07|31.8|37.5|A|A|The lamp keeper on the outside gallery in wind and rain, holding the rail, the beam above her head|wind pulls her hair and sweater, she sings toward the sea, slow crane up
+s08|37.5|41|B|B|Medium shot of the rower in the boat, his face lit by the beam, rain on his beard, singing|he stops rowing, lifts his face to the light and sings
+s09|41|43.5|-|-|The same wide shot of the lighthouse|the beam sweeps over the sea
+s10|43.5|46|B|B|Close-up of the rower near the shore, calm water behind him, singing with a tired smile|he sings quietly, the boat rocks gently
+s11|46|50|A|-|Inside the lighthouse, a heavy wooden door seen from the side, closed, the lamp keeper waits with her lantern|the door swings open into the room, warm light falls on the wet stones outside, she steps forward

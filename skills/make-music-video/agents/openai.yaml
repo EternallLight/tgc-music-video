@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make a Music Video"
+  short_description: "From a song to a finished music video"
+  default_prompt: "Use $make-music-video to make a music video for my song."

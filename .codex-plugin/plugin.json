@@ -1,0 +1,15 @@
+{
+  "name": "tgc-music-video",
+  "version": "0.1.0",
+  "description": "Make a full AI music video in chat: write and generate the song, split the voice, time the lyrics, draw characters and frames, animate, check the lips, assemble with titles and subtitles, upscale to 4K, and prepare the YouTube upload.",
+  "author": { "name": "Andrey Gruniov" },
+  "repository": "https://github.com/EternallLight/tgc-music-video",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TGC Music Video",
+    "shortDescription": "From a song idea to a finished music video",
+    "developerName": "Andrey Gruniov",
+    "category": "Productivity"
+  }
+}
