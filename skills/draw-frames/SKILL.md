@@ -1,6 +1,6 @@
 ---
 name: draw-frames
-description: Draw character sheets, the first frame of every shot, end frames, title lettering and cover art for a video, with the same faces everywhere. Use for "draw the characters", "make the frames", "draw the title", "this frame is wrong, fix it".
+description: Draw the first frame of every shot, end frames, title lettering and cover art for a video, with the same faces everywhere. Use for "make the frames", "draw the title", "this frame is wrong, fix it".
 ---
 
 # Draw the pictures
@@ -15,13 +15,7 @@ description: Draw character sheets, the first frame of every shot, end frames, t
 
 ## 1. Characters
 
-One sheet per character, with the face large and the whole body from the front and the back.
-
-```
-RUN frames picture characters/A.png "PROMPT"
-```
-
-**The user approves every sheet before the next step.** All later pictures copy the sheet. Describe invented people. Do not use a photo of a real person without their permission, and do not copy film or game characters.
+The sheets come first. If `characters/` has no approved sheets, use `design-characters`.
 
 ## 2. Frames
 
@@ -30,7 +24,7 @@ RUN frames shots s01 s05 s08
 RUN frames shots all
 ```
 
-Draw three very different shots first and check the look with the user. Then draw the rest. Ready frames are skipped, so the same command also continues after a stop. If a worker fails, read the log it names.
+Draw three very different shots first: a close face, a wide shot and one from behind or in the dark. Compare them with the sheets and check the look with the user. Then draw the rest. Ready frames are skipped, so the same command also continues after a stop. If a worker fails, read the log it names.
 
 ## 3. Look at every picture
 

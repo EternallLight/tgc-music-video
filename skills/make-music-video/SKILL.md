@@ -23,7 +23,7 @@ You run the whole path and stop where the user must decide. Each step has its ow
 |---|---|---|---|
 | 1 | Lyrics and song | `write-song`, or skip it if the song exists | the lyrics, then the take |
 | 2 | Voice and line times | `separate-vocals`, `sync-lyrics` | who sings which line |
-| 3 | Characters | `draw-frames` | every character sheet |
+| 3 | Characters | `design-characters` | every character sheet |
 | 4 | Shot list | this skill, [shot-list.md](references/shot-list.md) | the list, the price and a credit limit |
 | 5 | Frames | `draw-frames` | all frames, on one sheet |
 | 6 | One test shot, a singing one | `animate-shots` | the shot, before the rest is paid for |

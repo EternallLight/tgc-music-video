@@ -4,7 +4,7 @@
   <img src="docs/hero.png" alt="The Gray Cat, a chunky British Shorthair in headphones, editing a music video at a tidy desk" width="100%">
 </p>
 
-Make a full AI music video by talking to Claude Code or Codex. You bring an idea or a song. The agent writes, times, draws, animates and assembles, and it stops for your approval before each paid step.
+Make a full AI music video by talking to Claude Code or Codex. You bring an idea or a song. The agent writes the song, times the lyrics, designs the characters, draws, animates and assembles. It stops for your approval before each paid step.
 
 ![Two characters and four frames, drawn for the example song](docs/example.jpg)
 
@@ -16,7 +16,8 @@ Make a full AI music video by talking to Claude Code or Codex. You bring an idea
 | `write-song` | "Write a sea ballad and generate it" |
 | `separate-vocals` | "Remove the voice from this song" |
 | `sync-lyrics` | "Make subtitles for this song" |
-| `draw-frames` | "Draw the characters" |
+| `design-characters` | "Create two characters and keep them the same in every shot" |
+| `draw-frames` | "Draw the frames" |
 | `animate-shots` | "Animate the first shot" |
 | `assemble-clip` | "Make a draft with subtitles" |
 | `prepare-youtube` | "Make a cover and a description" |
@@ -71,7 +72,7 @@ Splitting the voice, timing, assembling and subtitles stay on your computer.
 | Pictures | yes, through Codex | no, only the printed prompts |
 | Video and 4K | partly, see below | no |
 
-We made a full clip of 59 shots and its 4K copy with an earlier version of the video script. With this version we paid for one test shot. The price limit, the payment and the download worked, but the character sang the wrong words. We then changed the request back to the wording from the full clip. We have not paid for another shot since, so start with one test shot of your own.
+We made a full clip of 59 shots and its 4K copy with an earlier version of the video script. With this version we paid for two takes of one singing shot. In the first take the character sang the wrong words, so we changed the request. The second take matched the song. 4K was not tested again. Start with one test shot of your own.
 
 Other services can work too. The skills say what a service must be able to do.
 
